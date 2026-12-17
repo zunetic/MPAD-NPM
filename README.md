@@ -5,6 +5,12 @@
 
 A reproducible benchmark dataset for detecting malicious packages in the npm ecosystem.
 
+## Dataset access
+
+[![Request dataset access by email](https://img.shields.io/badge/Request_dataset_access-0969DA?style=for-the-badge)](mailto:tahir.biit@gmail.com?subject=Dataset%20access%20request%20-%20MPAD-NPM&body=I%20would%20like%20to%20request%20access%20to%20MPAD-NPM.%0D%0A%0D%0AFull%20name%3A%20%0D%0AAffiliation%3A%20%0D%0AGitHub%20username%3A%20%0D%0ARequested%20files%20or%20version%3A%20%0D%0AResearch%20purpose%3A%20)
+
+The button opens an email draft. Complete the fields and send it for review. If your email app does not open, email **tahir.biit@gmail.com** with your name, affiliation, GitHub username, requested files or version, and research purpose. Please keep personal details out of public issues.
+
 ---
 
 ## Dataset Overview
